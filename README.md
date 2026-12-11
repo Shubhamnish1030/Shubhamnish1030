@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://github.com/Shubhamnish1030">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=2F81F7&center=true&vCenter=true&width=600&lines=AI+Engineer+%7C+LLMs+%2B+Databases;Open-source+contributor+%40+Vitess%2C+MariaDB%2C+Google;Building+agents+that+talk+to+data" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=2F81F7&center=true&vCenter=true&width=600&lines=AI+Engineer+%7C+LLMs+%2B+Databases;Open-source+contributor+%40+Vitess%2C+OpenEverest%2C+MariaDB;Building+agents+that+talk+to+data" alt="Typing SVG" />
   </a>
 </p>
 
@@ -31,16 +31,16 @@
 | <img src="https://github.com/vitessio.png" width="16"/> **Vitess** (CNCF) | [vtctld: report `ValidateSchemaKeyspace` vschema findings per shard](https://github.com/vitessio/vitess/pull/21901) (Go) | ![](https://img.shields.io/github/pulls/detail/state/vitessio/vitess/21901?label=) |
 | <img src="https://github.com/googleapis.png" width="16"/> **Google MCP Toolbox** | [Use the InnoDB lock tables on MariaDB in `mysql-list-all-locks`](https://github.com/googleapis/mcp-toolbox/pull/4451) (Go, MCP) | ![](https://img.shields.io/github/pulls/detail/state/googleapis/mcp-toolbox/4451?label=) |
 | <img src="https://github.com/openeverest.png" width="16"/> **OpenEverest** | [Put validation rules under `validation` in the builder seed schema](https://github.com/openeverest/openeverest/pull/3565) (TypeScript) | ![](https://img.shields.io/github/pulls/detail/state/openeverest/openeverest/3565?label=) |
-| <img src="https://github.com/openeverest.png" width="16"/> **OpenEverest provider-mariadb** | [Delete the data PVCs when an Instance is deleted](https://github.com/openeverest/provider-mariadb/pull/126) (Go, Kubernetes operator) | ![](https://img.shields.io/github/pulls/detail/state/openeverest/provider-mariadb/126?label=) |
+| <img src="https://github.com/openeverest.png" width="16"/> **OpenEverest provider-mariadb** | [Delete the data PVCs when an Instance is deleted](https://github.com/openeverest/provider-mariadb/commit/82cc7f9c4) (Go, Kubernetes operator; landed in [#171](https://github.com/openeverest/provider-mariadb/pull/171)) | ![](https://img.shields.io/github/pulls/detail/state/openeverest/provider-mariadb/171?label=) |
 
 <sub>Status badges update live.</sub>
 
 ---
 
-### 🔨 Currently building
+### 🔨 Projects
 
-- **MCP server for SQL databases**: lets Claude query a database through the Model Context Protocol
-- **Self-correcting text-to-SQL agent**: writes SQL, runs it, fixes its own errors, measured on an eval set
+- **[text-to-sql-agent](https://github.com/Shubhamnish1030/text-to-sql-agent)**: LLM agent that answers natural-language questions over SQL databases, fixes its own SQL errors, and is measured with an execution-accuracy eval
+- **[job-match-search](https://github.com/Shubhamnish1030/job-match-search)**: semantic job search and resume-to-job matching with local embeddings, preference filters and a BM25 comparison eval
 
 ---
 
